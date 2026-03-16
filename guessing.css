@@ -1,0 +1,45 @@
+body {
+  background: linear-gradient(
+    to right,
+    rgba(84, 55, 164, 0.893),
+    rgba(201, 197, 197, 0.753),
+    rgb(2, 4, 53)
+  );
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  width: 400px;
+  margin: auto;
+  background-color: rgb(179, 229, 245);
+  border: 2px solid brown;
+  height: 500px;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+button {
+  width: 100px;
+  height: 45px;
+  background-color: whitesmoke;
+  color: rgba(42, 61, 165, 0.247);
+  border: 1px solid rgb(25, 0, 255);
+  justify-content: center;
+  font-size: 15px;
+}
+
+#value {
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+#value1 {
+  font-size: 25px;
+  font-weight: bold;
+  font-style: italic;
+}

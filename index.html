@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guessing game</title>
+    <link rel="stylesheet" href="guessing.css">
+</head>
+
+<body>
+    <section>
+        <p id="value">Click on this button to get your random number </p>
+        <button onclick="inter()">Click me</button>
+
+        <p id="value1">Guessing number </p>
+    </section>
+</body>
+
+</html>
+<script>
+    let button = document.getElementById('inter');
+    let Num = document.getElementById('value1');
+    function inter() {
+        let randomNum = Math.floor(Math.random() * 101);
+        Num.textContent = randomNum;
+        console.log(randomNum);
+
+    }
+</script>
